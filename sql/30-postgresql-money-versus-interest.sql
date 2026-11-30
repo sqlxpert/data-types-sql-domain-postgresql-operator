@@ -5,7 +5,7 @@
 
 
 -- money value versus interest rate example
--- postgresql 18
+-- postgresql 18, 19
 
 
 

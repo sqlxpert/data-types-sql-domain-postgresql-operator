@@ -5,7 +5,7 @@
 
 
 -- county and city name example
--- postgresql 18
+-- postgresql 18, 19
 
 
 

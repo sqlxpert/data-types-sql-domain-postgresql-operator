@@ -1,0 +1,19 @@
+# If you like Python data type hints, you might like SQL domains
+# github.com/sqlxpert/data-types-sql-domain-postgresql-operator
+# GPLv3, Copyright Paul Marcelin
+
+# Default: ignore
+
+*
+
+# Exception: include
+
+!.gitignore
+
+!.gitattributes
+
+!LICENSE*.md
+!README.md
+!index.md
+!sql
+!sql/*.sql
